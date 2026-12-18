@@ -4,13 +4,23 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0100-same-tree](https://github.com/ankitkumar764/LeetCode_Questions/tree/master/0100-same-tree) |
 | [0841-keys-and-rooms](https://github.com/ankitkumar764/LeetCode_Questions/tree/master/0841-keys-and-rooms) |
 ## Breadth-First Search
 |  |
 | ------- |
+| [0100-same-tree](https://github.com/ankitkumar764/LeetCode_Questions/tree/master/0100-same-tree) |
 | [0841-keys-and-rooms](https://github.com/ankitkumar764/LeetCode_Questions/tree/master/0841-keys-and-rooms) |
 ## Graph Theory
 |  |
 | ------- |
 | [0841-keys-and-rooms](https://github.com/ankitkumar764/LeetCode_Questions/tree/master/0841-keys-and-rooms) |
+## Tree
+|  |
+| ------- |
+| [0100-same-tree](https://github.com/ankitkumar764/LeetCode_Questions/tree/master/0100-same-tree) |
+## Binary Tree
+|  |
+| ------- |
+| [0100-same-tree](https://github.com/ankitkumar764/LeetCode_Questions/tree/master/0100-same-tree) |
 <!---LeetCode Topics End-->
