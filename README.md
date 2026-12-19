@@ -23,4 +23,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/ankitkumar764/LeetCode_Questions/tree/master/0100-same-tree) |
+## Array
+|  |
+| ------- |
+| [0283-move-zeroes](https://github.com/ankitkumar764/LeetCode_Questions/tree/master/0283-move-zeroes) |
+## Two Pointers
+|  |
+| ------- |
+| [0283-move-zeroes](https://github.com/ankitkumar764/LeetCode_Questions/tree/master/0283-move-zeroes) |
 <!---LeetCode Topics End-->
